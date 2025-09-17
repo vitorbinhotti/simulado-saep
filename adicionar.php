@@ -25,21 +25,25 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset.css">
     <title>Adicionar Turma</title>
 </head>
 
 <body>
     <form method="POST">
-        <label for="id">ID:</label>
-        <input type="text" name="id" required>
-        <br><br>
-        <label for="nome">Nome:</label>
-        <input type="text" name="nome" required>
-        <br><br>
-        <label for="id_professor">ID Professor:</label>
-        <input type="text" name="id_professor" required>
-        <br><br>
-        <button type="submit">Adicionar</button>
+        <div class="card">
+            <label for="id">ID:</label>
+            <input type="text" name="id" required>
+            <br><br>
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" required>
+            <br><br>
+            <label for="id_professor">ID Professor:</label>
+            <input type="text" name="id_professor" required>
+            <br><br>
+            <button type="submit">Adicionar</button>
+        </div>
     </form>
 </body>
 

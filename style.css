@@ -69,6 +69,7 @@
   }
 
   .visualizar {
+      text-decoration: none;
       background-color: green;
       color: black;
   }

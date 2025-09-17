@@ -16,7 +16,7 @@ include 'db.php';
 <body>
     <nav class="nav">
         <?php if (!empty($_SESSION["user_id"])): ?>
-            <h3>Bem-vindo, <?= $_SESSION["nome"] ?>!</h3>
+            <h3><?= $_SESSION["nome"]?></h3>
 
             <p><a href="logout.php?logout=1">Sair</a></p>
 

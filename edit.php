@@ -33,19 +33,22 @@ $row = $result->fetch_assoc();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset.css">
     <title>Editar Turmas</title>
 </head>
 
 <body>
     <form action="edit.php?id=<?php echo $row['id']; ?>" method="POST">
-        <label for="id">ID:</label>
-        <input type="text" name="id" value="<?php echo $row['id']; ?>" required>
-        <br><br>
-        <label for="nome">Nome:</label>
-        <input type="name" name="nome" value="<?php echo $row['nome']; ?>" required>
-        <br><br>
-        <input type="submit" value="Atualizar">
-
+        <div class="card">
+            <label for="id">ID:</label>
+            <input type="text" name="id" value="<?php echo $row['id']; ?>" required>
+            <br><br>
+            <label for="nome">Nome:</label>
+            <input type="name" name="nome" value="<?php echo $row['nome']; ?>" required>
+            <br><br>
+            <input type="submit" value="Atualizar">
+        </div>
     </form>
 
 </body>
