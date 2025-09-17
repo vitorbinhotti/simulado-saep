@@ -1,0 +1,8 @@
+<?php
+include 'db.php';
+
+if (isset($_GET['logout'])) {
+    session_destroy();
+    header("Location: login.php");
+    exit;
+}
